@@ -154,3 +154,7 @@ body {
         opacity: 1;
     }
 }
+
+.card {
+    cursor: pointer;
+}
